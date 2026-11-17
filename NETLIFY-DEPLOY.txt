@@ -13,7 +13,7 @@ Included routes:
 /careers/
 /get-a-quote/
 
-The production HTML files are self-contained. The assets/ folder is included as a complete safety copy of the source images/fonts/licenses.
+Keep the assets/ folder with the production HTML files. The latest photographs are loaded from this folder.
 
 
 Rebuild shared route entries after editing index.html: node build.cjs

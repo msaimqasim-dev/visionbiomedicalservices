@@ -1,4 +1,6 @@
-# Image audit and source manifest — revision 4
+# Image audit and source manifest — revision 4 (archive)
+
+See [current image sources](../client-latest/IMAGE-SOURCES.md) for later changes. The former Home General Medical monitor JPEG was removed from the project.
 
 All 11 original unique raster assets were visually inspected, including every expertise-tab state, brand/partner graphics and historical photograph. Repeated uses across all seven routes share these same embedded assets.
 
